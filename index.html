@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>오늘 뭐먹지? 🍱</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app">
+
+    <!-- HEADER -->
+    <header class="header">
+      <div class="header-inner">
+        <span class="header-emoji">🍱</span>
+        <h1 class="header-title">오늘 뭐먹지?</h1>
+        <span class="header-sub">점심 메뉴 룰렛</span>
+      </div>
+    </header>
+
+    <main class="main">
+
+      <!-- ROULETTE SECTION -->
+      <section class="roulette-section">
+        <div class="wheel-wrap">
+          <div class="wheel-pointer">▼</div>
+          <canvas id="wheel" width="420" height="420"></canvas>
+        </div>
+
+        <button class="spin-btn" id="spinBtn">
+          <span class="spin-btn-text">돌려!</span>
+        </button>
+
+        <!-- RESULT -->
+        <div class="result-box" id="resultBox">
+          <div class="result-label">오늘의 점심</div>
+          <div class="result-name" id="resultName">—</div>
+        </div>
+      </section>
+
+      <!-- MENU EDITOR -->
+      <section class="editor-section">
+        <div class="editor-header">
+          <h2 class="editor-title">메뉴 목록 편집</h2>
+          <span class="editor-count" id="menuCount">0개</span>
+        </div>
+
+        <div class="add-row">
+          <input
+            class="add-input"
+            id="addInput"
+            type="text"
+            placeholder="메뉴 이름 입력 (예: 순대국밥)"
+            maxlength="16"
+          />
+          <button class="add-btn" id="addBtn">추가</button>
+        </div>
+
+        <ul class="menu-list" id="menuList"></ul>
+
+        <button class="reset-btn" id="resetBtn">기본 메뉴로 초기화</button>
+      </section>
+
+    </main>
+
+    <footer class="footer">매일 고민되는 점심, 운명에 맡겨봐 🎲</footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
